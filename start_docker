@@ -1,0 +1,11 @@
+xhost +local:docker
+
+docker run -itd --name ros_humble \
+    --entrypoint /bin/sh \
+    --net=host \
+    -e DISPLAY=$DISPLAY \
+    -v /tmp/.X11-unix:/tmp/.X11-unix \
+    -v $(pwd):/workspace \
+    osrf/ros:humble-desktop-full
+
+
