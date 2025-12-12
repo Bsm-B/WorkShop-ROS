@@ -1,0 +1,10 @@
+
+
+mkdir ros2_ws
+cd ros2_ws
+mkdir src
+cd src
+colcon build 
+ros2 pkg create qoobeerobot_controller --build-type ament_python --dependencies rclpy
+colcon build
+

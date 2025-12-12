@@ -1,0 +1,4 @@
+colcon build 
+
+source ./install/setup.py
+ros2 run qoobeerobot_controller test_node
