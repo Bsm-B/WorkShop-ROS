@@ -1,0 +1,33 @@
+running develop
+Removing /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot-controller.egg-link (link to .)
+running egg_info
+writing ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/PKG-INFO
+writing dependency_links to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/dependency_links.txt
+writing entry points to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/entry_points.txt
+writing requirements to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/requires.txt
+writing top-level names to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/top_level.txt
+reading manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+writing manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+copying qoobeerobot_controller/mysub.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+copying qoobeerobot_controller/mypub.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+running install
+running install_lib
+creating /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/mysub.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/mynode.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/__init__.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/mypub.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/mysub.py to mysub.cpython-310.pyc
+byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/mynode.py to mynode.cpython-310.pyc
+byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/__init__.py to __init__.cpython-310.pyc
+byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/mypub.py to mypub.cpython-310.pyc
+running install_data
+copying resource/qoobeerobot_controller -> /workspace/ros2_ws/src/install/qoobeerobot_controller/share/ament_index/resource_index/packages
+copying package.xml -> /workspace/ros2_ws/src/install/qoobeerobot_controller/share/qoobeerobot_controller
+running install_egg_info
+Copying ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing Publish = qoobeerobot_controller.mypub:mainSub script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+writing list of installed files to '/workspace/ros2_ws/src/build/qoobeerobot_controller/install.log'

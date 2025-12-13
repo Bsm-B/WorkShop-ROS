@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/PKG-INFO
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/dependency_links.txt
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/entry_points.txt
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/requires.txt
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/top_level.txt
+../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/zip-safe
+qoobeerobot_controller/__init__.py
+qoobeerobot_controller/temperature_listener.py
+qoobeerobot_controller/temperature_sensor.py
+resource/qoobeerobot_controller
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

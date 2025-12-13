@@ -1,0 +1,26 @@
+running egg_info
+writing ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/PKG-INFO
+writing dependency_links to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/dependency_links.txt
+writing entry points to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/entry_points.txt
+writing requirements to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/requires.txt
+writing top-level names to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/top_level.txt
+reading manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+writing manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+copying qoobeerobot_controller/temperature_sensor.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+copying qoobeerobot_controller/temperature_listener.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+running install
+running install_lib
+copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/temperature_sensor.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/temperature_listener.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/temperature_sensor.py to temperature_sensor.cpython-310.pyc
+byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/temperature_listener.py to temperature_listener.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing sensor script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+Installing sensor_sub script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+writing list of installed files to '/workspace/ros2_ws/src/build/qoobeerobot_controller/install.log'

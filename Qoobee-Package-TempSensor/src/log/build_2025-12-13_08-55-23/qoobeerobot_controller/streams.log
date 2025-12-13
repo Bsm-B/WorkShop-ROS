@@ -1,0 +1,19 @@
+[0.655s] Invoking command in '/workspace/ros2_ws/src/build/qoobeerobot_controller': PYTHONPATH=/workspace/ros2_ws/src/build/qoobeerobot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/ros2_ws/src/build/qoobeerobot_controller/build --no-deps symlink_data --force
+[0.967s] running develop
+[1.128s] running egg_info
+[1.128s] writing qoobeerobot_controller.egg-info/PKG-INFO
+[1.128s] writing dependency_links to qoobeerobot_controller.egg-info/dependency_links.txt
+[1.128s] writing entry points to qoobeerobot_controller.egg-info/entry_points.txt
+[1.128s] writing requirements to qoobeerobot_controller.egg-info/requires.txt
+[1.129s] writing top-level names to qoobeerobot_controller.egg-info/top_level.txt
+[1.130s] reading manifest file 'qoobeerobot_controller.egg-info/SOURCES.txt'
+[1.131s] writing manifest file 'qoobeerobot_controller.egg-info/SOURCES.txt'
+[1.133s] running build_ext
+[1.133s] Creating /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot-controller.egg-link (link to .)
+[1.134s] Installing mynode script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+[1.134s] 
+[1.134s] Installed /workspace/ros2_ws/src/build/qoobeerobot_controller
+[1.134s] running symlink_data
+[1.134s] symbolically linking /workspace/ros2_ws/src/build/qoobeerobot_controller/resource/qoobeerobot_controller -> /workspace/ros2_ws/src/install/qoobeerobot_controller/share/ament_index/resource_index/packages
+[1.135s] symbolically linking /workspace/ros2_ws/src/build/qoobeerobot_controller/package.xml -> /workspace/ros2_ws/src/install/qoobeerobot_controller/share/qoobeerobot_controller
+[1.163s] Invoked command in '/workspace/ros2_ws/src/build/qoobeerobot_controller' returned '0': PYTHONPATH=/workspace/ros2_ws/src/build/qoobeerobot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/ros2_ws/src/build/qoobeerobot_controller/build --no-deps symlink_data --force

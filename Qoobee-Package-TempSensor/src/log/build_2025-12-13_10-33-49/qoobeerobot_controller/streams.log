@@ -1,0 +1,28 @@
+[0.715s] Invoking command in '/workspace/ros2_ws/src/qoobeerobot_controller': PYTHONPATH=/workspace/ros2_ws/src/build/qoobeerobot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/qoobeerobot_controller build --build-base /workspace/ros2_ws/src/build/qoobeerobot_controller/build install --record /workspace/ros2_ws/src/build/qoobeerobot_controller/install.log --single-version-externally-managed install_data
+[0.993s] running egg_info
+[0.994s] writing ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/PKG-INFO
+[0.995s] writing dependency_links to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/dependency_links.txt
+[0.995s] writing entry points to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/entry_points.txt
+[0.995s] writing requirements to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/requires.txt
+[0.995s] writing top-level names to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/top_level.txt
+[0.999s] reading manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+[1.000s] writing manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+[1.000s] running build
+[1.000s] running build_py
+[1.000s] copying qoobeerobot_controller/temperature_sensor.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+[1.001s] copying qoobeerobot_controller/temperature_listener.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+[1.001s] running install
+[1.001s] running install_lib
+[1.002s] copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/temperature_sensor.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+[1.002s] copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/temperature_listener.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+[1.003s] byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/temperature_sensor.py to temperature_sensor.cpython-310.pyc
+[1.004s] byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/temperature_listener.py to temperature_listener.cpython-310.pyc
+[1.004s] running install_data
+[1.004s] running install_egg_info
+[1.007s] removing '/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[1.007s] Copying ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info
+[1.009s] running install_scripts
+[1.039s] Installing sensor script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+[1.040s] Installing sensor_sub script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+[1.040s] writing list of installed files to '/workspace/ros2_ws/src/build/qoobeerobot_controller/install.log'
+[1.060s] Invoked command in '/workspace/ros2_ws/src/qoobeerobot_controller' returned '0': PYTHONPATH=/workspace/ros2_ws/src/build/qoobeerobot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/qoobeerobot_controller build --build-base /workspace/ros2_ws/src/build/qoobeerobot_controller/build install --record /workspace/ros2_ws/src/build/qoobeerobot_controller/install.log --single-version-externally-managed install_data

@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing qoobeerobot_controller.egg-info/PKG-INFO
+writing dependency_links to qoobeerobot_controller.egg-info/dependency_links.txt
+writing entry points to qoobeerobot_controller.egg-info/entry_points.txt
+writing requirements to qoobeerobot_controller.egg-info/requires.txt
+writing top-level names to qoobeerobot_controller.egg-info/top_level.txt
+reading manifest file 'qoobeerobot_controller.egg-info/SOURCES.txt'
+writing manifest file 'qoobeerobot_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot-controller.egg-link (link to .)
+Installing mynode script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+
+Installed /workspace/ros2_ws/src/build/qoobeerobot_controller
+running symlink_data
+symbolically linking /workspace/ros2_ws/src/build/qoobeerobot_controller/resource/qoobeerobot_controller -> /workspace/ros2_ws/src/install/qoobeerobot_controller/share/ament_index/resource_index/packages
+symbolically linking /workspace/ros2_ws/src/build/qoobeerobot_controller/package.xml -> /workspace/ros2_ws/src/install/qoobeerobot_controller/share/qoobeerobot_controller

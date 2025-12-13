@@ -1,0 +1,24 @@
+[0.656s] Invoking command in '/workspace/ros2_ws/src/qoobeerobot_controller': PYTHONPATH=/workspace/ros2_ws/src/build/qoobeerobot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/qoobeerobot_controller build --build-base /workspace/ros2_ws/src/build/qoobeerobot_controller/build install --record /workspace/ros2_ws/src/build/qoobeerobot_controller/install.log --single-version-externally-managed install_data
+[0.931s] running egg_info
+[0.932s] writing ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/PKG-INFO
+[0.932s] writing dependency_links to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/dependency_links.txt
+[0.932s] writing entry points to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/entry_points.txt
+[0.933s] writing requirements to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/requires.txt
+[0.933s] writing top-level names to ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/top_level.txt
+[0.934s] reading manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+[0.936s] writing manifest file '../build/qoobeerobot_controller/qoobeerobot_controller.egg-info/SOURCES.txt'
+[0.936s] running build
+[0.936s] running build_py
+[0.936s] copying qoobeerobot_controller/mynode.py -> /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller
+[0.936s] running install
+[0.936s] running install_lib
+[0.937s] copying /workspace/ros2_ws/src/build/qoobeerobot_controller/build/lib/qoobeerobot_controller/mynode.py -> /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller
+[0.938s] byte-compiling /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller/mynode.py to mynode.cpython-310.pyc
+[0.938s] running install_data
+[0.938s] running install_egg_info
+[0.940s] removing '/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[0.941s] Copying ../build/qoobeerobot_controller/qoobeerobot_controller.egg-info to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages/qoobeerobot_controller-0.0.0-py3.10.egg-info
+[0.941s] running install_scripts
+[0.965s] Installing mynode script to /workspace/ros2_ws/src/install/qoobeerobot_controller/lib/qoobeerobot_controller
+[0.965s] writing list of installed files to '/workspace/ros2_ws/src/build/qoobeerobot_controller/install.log'
+[0.987s] Invoked command in '/workspace/ros2_ws/src/qoobeerobot_controller' returned '0': PYTHONPATH=/workspace/ros2_ws/src/build/qoobeerobot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/qoobeerobot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/qoobeerobot_controller build --build-base /workspace/ros2_ws/src/build/qoobeerobot_controller/build install --record /workspace/ros2_ws/src/build/qoobeerobot_controller/install.log --single-version-externally-managed install_data

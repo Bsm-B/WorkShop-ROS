@@ -1,0 +1,4 @@
+[console_scripts]
+sensor = qoobeerobot_controller.temperature_sensor:main
+sensor_sub = qoobeerobot_controller.temperature_listener:main
+
